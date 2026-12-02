@@ -126,6 +126,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - It is calm. It holds still and never pulses. Only something live may breathe, and then slowly.
 - It reads the theme's own roles, so each theme lights itself.
 - Every visual change asks whether the light belongs in it. Light that only decorates is left out.
+- **One Light may come into fiat.** Carter, 12/02: "we can bend the rules, let onelight and gamify, lets follow our Christ instinct". The rail's current room sits in a round pool of its light, the people here now in a soft house light, and your portrait in a glowing ring. Bend toward light that means something, never toward noise.
 
 ## Envoys
 
@@ -193,7 +194,7 @@ Carter, 12/02: "a lighter clarity identity, and folio must take its own aswell. 
 - **The VSL is the hero.** Carter's own video sales letter, well produced, front and centre where the headline sits now. Carter, 12/02: "ill definately recoded a VSL to put well produced, front and center where the text now sits".
 - **Negative light.** On Clarity's light ground, Book a call goes dark on hover, holding a little blue, with a blue rim and a wide blue light round it: the light's source turned inside out. Carter, 12/02: "i thjink the effect is cool and we can lean into it".
 - **Folio on the site is shown at work.** The best frame is the Inbox with AI handling a reply: "Next AI reply, sends in 0:40", with Send now and Edit and take over. That is the promise ("AI that... asks before it acts") made visible.
-- **Open: the spark on Clarity's site.** The site's light carries Iconoir's spark in Clarity blue as its dust and before the creed (Carter, 12/02: "maybe this in our blue to replace the small dust particles?"). Under Marks, the spark is Folio's mark and is not reused as an ornament. Carter rules which gives.
+- **The spark goes where it pleases.** Carter, 12/02: "spark goes wherever it pleases". It drifts through Clarity's light in Clarity blue and marks the creed; the rule that a mark is not an ornament gives way for the spark.
 
 ## Signs it is not finished
 
