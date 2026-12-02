@@ -8,7 +8,7 @@ These are rules, not values. Sizes, colours and fonts live in each project's tok
 
 - **Folio** opens on the fiat themes: a dialed-in, ordinary CRM, light or dark, never dark by default. Every rule here applies.
 - **The HUD theme** turns that CRM into something more magical. Light is its material. Every rule here applies, and Light weighs more.
-- **The Clarity website** is a normal, friendly site with real content, testimonials, videos and docs. It takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and nothing else.
+- **The Clarity website** is a normal, friendly site with real content, videos and docs, and Carter as its face. It takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and the rules in [The Clarity website](#the-clarity-website) below.
 
 ## Bare
 
@@ -163,6 +163,18 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - App screens rarely need one. Their moments come from the product.
 - Where a picture belongs, a public-domain painting or a real photograph comes before a generated image. Credit it quietly.
 - Sample data is synthetic and plausible.
+
+## The Clarity website
+
+Carter, 12/02: "a lighter clarity identity, and folio must take its own aswell. we need to build out brand identity and provide actual free value, and ill be the face of clarity."
+
+- **Lighter.** Clarity is a bright studio, not a dark room. Space, one accent and real light do the work.
+- **A face.** Carter appears in person, on camera and in photographs, before any figure or claim. People come to him for "taste and lucidity... strategy and execution" (Carter, 12/02).
+- **Value first.** Each page gives something real away (a video, a guide, a template, a skill) before it asks for anything, and leaves room for more kinds to come.
+- **One next step per page.** Book a call on Clarity's pages; Book a demo on Folio's.
+- **Consent first.** A client's name, words, mark, numbers or screens appear only after we ask and they say yes, in writing. Carter, 12/02: "odyssey deal was terminated due to me putting matthews testimonial without asking him. my mistake".
+- **Folio is shown as its own brand.** On Clarity's site it is a window into Folio, in Folio's own look; Folio's own pages carry "by Clarity" and little else of the studio. Carter, 12/02, on how Folio looks apart from Clarity: "a bit more magical, onelight influence from behind the scenes for now. VERY proprietary and perfected".
+- **Icons clarify.** Each says what its thing is, and none is there to fill space. Carter, 12/02: "icons and visual things should appeal to the eye and convey and clarify the necessary information."
 
 ## Signs it is not finished
 
