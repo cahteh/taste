@@ -30,4 +30,5 @@ Use them as a check. Everything said or shipped should hold all three: character
 - Say what happened and what can be done, in the person's words: "Didn't send. The number bounced." Not codes, not blame.
 - No filler and no flavour text that says nothing.
 - Compliance is "built for", never "certified". Numbers are the client's, approved in writing.
+- A client's name, words, mark or screens are used only after we ask and they say yes, in writing (12/02).
 - Carter writes the words. Never invent copy. A slot waiting for him is shown as `[bracketed]`.

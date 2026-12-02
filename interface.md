@@ -8,7 +8,7 @@ These are rules, not values. Sizes, colours and fonts live in each project's tok
 
 - **Folio** opens on the fiat themes: a dialed-in, ordinary CRM, light or dark, never dark by default. Every rule here applies.
 - **The HUD theme** turns that CRM into something more magical. Light is its material. Every rule here applies, and Light weighs more.
-- **The Clarity website** is a normal, friendly site with real content, testimonials, videos and docs. It takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and nothing else.
+- **The Clarity website** is a normal, friendly site with real content, videos and docs, and Carter as its face. It takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and the rules in [The Clarity website](#the-clarity-website) below.
 
 ## Bare
 
@@ -45,6 +45,9 @@ Folio keeps a person on their frequency. It never hurries them.
 - A room with something new shows a count. Never a bare dot.
 - A collapsed rail names each room in a tip. The first tip waits; the rest follow the pointer at once.
 - Settings and the other pages open from the portrait menu. The rail is crossed by keyboard as well as by hand.
+- **The inverse nav.** The frame (rail, top bar, phone bar) takes the other mode from the room: a light rail round a dark room, a dark rail round a light one. Paper stays paper. Carter, 12/01: "i like the idea of having the light / dark fiat crm modes have an inverse nav interface color"; 12/02: "dark, with light nav for the mvp" and "some users we shoot will use the light mode too!" (Sophia's board 61.)
+- **Who's here sits at the foot of the rail.** Up to three people here now, each with a status dot, then +N, above your own portrait in an accent ring. Presence, not settings. Carter, 12/02: "take the bottom left concept too we need that" (board 60).
+- **The rail is set per business.** A blueprint chooses its rooms; one business has Forms on its rail and no Drive, another a sheet as a room or a Pulse widget. Carter, 12/02: "for some, forms may be in their default nav, and no drive... they also may have a folio sheet as an actual room or at least a homepage/launchpad widget." 
 
 ## Rooms
 
@@ -54,6 +57,13 @@ Folio keeps a person on their frequency. It never hurries them.
 - A room opens full screen, split beside another, or as a companion beside the one in use.
 - Each room opens one way and closes one way. Escape goes back one step, on every page.
 - The house lights go down when a room opens, so its light can be read.
+- **Fewer, stronger rooms.** Carter's rulings, 12/02, written up in folio `docs/design/2026-12-02-rooms-consolidated.md`:
+  - Contacts and Pipeline are one room, **Deals**: "contacts + pipeline = deals (thats good i like)".
+  - Schedule holds booking and the day planner: "better schedule yes good".
+  - Inbox becomes **Front Desk**, where an agent will sit later: "can we rename inbox? maybe front desk or something like this... can have an agent that sits on this area".
+  - A form is a Drive file that opens in Folio's editor, with a breadcrumb back to Drive.
+  - Reports are Pulse widgets: "reports = pulse widgets GOOD". And "yes better settings !!!".
+- Ask Folio lives in the top bar of every room, not on the rail.
 
 ## Sheets
 
@@ -72,6 +82,7 @@ Folio keeps a person on their frequency. It never hurries them.
 - Folio is a CRM first. The game sits behind it, reached on purpose, and stays out of fiat's daily screens.
 - What is lit records what a person did, taken from History. Each lit thing names the record that lit it and opens it.
 - No points, streaks, numbered levels or leaderboards. No confetti or sparkle. No copy that explains the game.
+- **Except the Sales room**, which is a game on purpose. Carter, 12/02: "sales room is good we want wolf of wall st energy big time gamified and allows for admins to pull the strings, make it fun and actuallygood. love this actually." Leaderboards, contests and levels live there (Sophia's boards 25 to 31), set and steered by admins. It is still fun because it is good, not because it is loud.
 - **The Craft in One Light is a sky.** Each room is a constellation, each deed a star, the Calling a few faint stars at the rim. The screen holds about one constellation; the whole sky is crossed by free camera, with a small map and a way home. Carter, 11/26: "the full span of this skill tree requireds navigating free cam around the board"; "almost like constallations, were getting somwhere, destiny UX is cool".
 - **The Craft in fiat is simplified advancements.** One tab per room held, a small fixed tree read left to right that fits one screen: square frames, elbow lines, a card on hover. Carter, 11/26: "a simplified advancements, a la minecraft, for the fiat view of these". The mechanic is taken, never the look, art or icons.
 - What is next is named; what lies beyond it stays unnamed and faint.
@@ -115,6 +126,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - It is calm. It holds still and never pulses. Only something live may breathe, and then slowly.
 - It reads the theme's own roles, so each theme lights itself.
 - Every visual change asks whether the light belongs in it. Light that only decorates is left out.
+- **One Light may come into fiat.** Carter, 12/02: "we can bend the rules, let onelight and gamify, lets follow our Christ instinct". The rail's current room sits in a round pool of its light, the people here now in a soft house light, and your portrait in a glowing ring. Bend toward light that means something, never toward noise.
 
 ## Envoys
 
@@ -123,6 +135,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - An envoy speaks under its own name and carries a mark that says it is an envoy. A person's words carry no mark.
 - The mark opens to show where the envoy comes from. Nothing about an agent is hidden from the people it speaks to.
 - AI is never drawn as sparkles, blobs or magic wands. An envoy is shown by its name and its mark.
+- **An envoy may have its own avatar.** The Front Desk agent sits at its desk; the agent in Workflows has an avatar of its own; the Agents room stays for admins. Carter, 12/02: "agents can be integrated with the workflow but this may be in a simaler way to the front desk agent, a diff avatar dedicated to workflows... and the agents room stays for admin stuff". How an envoy looks while it listens (Life Time's breathing field of light is the reference) is not ruled.
 
 ## Motion
 
@@ -163,6 +176,25 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - App screens rarely need one. Their moments come from the product.
 - Where a picture belongs, a public-domain painting or a real photograph comes before a generated image. Credit it quietly.
 - Sample data is synthetic and plausible.
+- **Show workspaces are characters.** Carter chooses each one and how their workspace looks; it is populated to match. The first is Ben Kenobi, an agency founder, the site's general example. Presets follow: Agency first, then S6 / Command, then others. Carter, 12/02: "we can make up diffrent charicters (i choose) and decide how their workspace would look and populate it as such". A client's workspace is never a show workspace; EH Baker gets its own keynote.
+- **Shoot what is real.** Folio's media comes from its production code on sample data, at a set hour (Wednesday, 9:41 AM), with nothing a live app wouldn't show.
+
+## The Clarity website
+
+Carter, 12/02: "a lighter clarity identity, and folio must take its own aswell. we need to build out brand identity and provide actual free value, and ill be the face of clarity."
+
+- **Lighter.** Clarity is a bright studio, not a dark room. Space, one accent and real light do the work.
+- **A face.** Carter appears in person, on camera and in photographs, before any figure or claim. People come to him for "taste and lucidity... strategy and execution" (Carter, 12/02).
+- **Value first.** Each page gives something real away (a video, a guide, a template, a skill) before it asks for anything, and leaves room for more kinds to come.
+- **One next step per page.** Book a call on Clarity's pages; Book a demo on Folio's.
+- **Consent first.** A client's name, words, mark, numbers or screens appear only after we ask and they say yes, in writing. Carter, 12/02: "odyssey deal was terminated due to me putting matthews testimonial without asking him. my mistake".
+- **Folio is shown as its own brand.** On Clarity's site it is a window into Folio, in Folio's own look; Folio's own pages carry "by Clarity" and little else of the studio. Carter, 12/02, on how Folio looks apart from Clarity: "a bit more magical, onelight influence from behind the scenes for now. VERY proprietary and perfected".
+- **Icons clarify.** Each says what its thing is, and none is there to fill space. Carter, 12/02: "icons and visual things should appeal to the eye and convey and clarify the necessary information."
+- **Nothing public is a placeholder.** A part still waiting for Carter's words stays off the public pages and returns by itself once he writes it.
+- **The VSL is the hero.** Carter's own video sales letter, well produced, front and centre where the headline sits now. Carter, 12/02: "ill definately recoded a VSL to put well produced, front and center where the text now sits".
+- **Negative light.** On Clarity's light ground, Book a call goes dark on hover, holding a little blue, with a blue rim and a wide blue light round it: the light's source turned inside out. Carter, 12/02: "i thjink the effect is cool and we can lean into it".
+- **Folio on the site is shown at work.** The best frame is the Inbox with AI handling a reply: "Next AI reply, sends in 0:40", with Send now and Edit and take over. That is the promise ("AI that... asks before it acts") made visible.
+- **The spark goes where it pleases.** Carter, 12/02: "spark goes wherever it pleases". It drifts through Clarity's light in Clarity blue and marks the creed; the rule that a mark is not an ornament gives way for the spark.
 
 ## Signs it is not finished
 
