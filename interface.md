@@ -8,6 +8,7 @@ These are rules, not values. Sizes, colours and fonts live in each project's tok
 
 - **Folio** opens on the fiat themes: a dialed-in, ordinary CRM, light or dark, never dark by default. Every rule here applies.
 - **The HUD theme** turns that CRM into something more magical. Light is its material. Every rule here applies, and Light weighs more.
+- **A lite workspace**, a client's, is Macro lite: the basics done well, light as the medium, arranged to fit its people. Carter, 12/3: "we keep it macrolite... light is our medium we can arrange it however and craft RESPONSIVE, and simple UX to help out users self actualize and self trancend". And: "macro has the basics down very well and the basics are most important". Its direction grows from what is ruled, not from bake-offs.
 - **The Clarity website** is a normal, friendly site with real content, testimonials, videos and docs. It takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and nothing else.
 
 ## Bare
@@ -16,6 +17,7 @@ These are rules, not values. Sizes, colours and fonts live in each project's tok
 - No title that repeats the navigation or the breadcrumb. A section does not restate its own name. A home screen's greeting is its title.
 - What may stay: a real constraint, a consequence the person must know before acting, and a status.
 - One place to change a setting. One save per view, and autosave where it can.
+- A workspace's settings hold only what its people use. Staff and developer settings live in the console. Carter, 12/3: "all dev / clarity admin stuff should be on my console interface shadowream to clean up our product".
 
 ## Calm
 
@@ -34,17 +36,23 @@ Folio keeps a person on their frequency. It never hurries them.
 - Spacing steps by 4. Space inside a group is smaller than space between groups. Equal things get equal sizes.
 - Things line up: icons in one column, labels on one line, numbers right-aligned.
 - Two control heights: one for main actions, one for compact ones.
+- **Rooms line up.** Every room shares one left edge, one top line and one right edge. Two shapes only: split (a list with the record beside it) or full, edge to edge. Home is the one centred room. Carter, 12/3: "i think all the rooms need to be alligned and properly balenced / configured..", then yes to edge to edge.
+- **No bar across the top.** The top controls float on the page, and only the page's content scrolls under them. Carter, 12/3: "i dont want any sort of bar up top, nav comps up top should float on page... when it is neccary it can happen within the page container so the uppar nav stays in place".
 - Nested radius: inner equals outer minus padding.
 
 ## Navigation
 
 - **The rail.** Flat, grouped rooms split by a rule. No nested trees and no catch-all menu on it. The owner chooses the rooms, and a person may change them for themselves.
 - A workspace with few rooms keeps the rail collapsed and fixed: icons only, no toggle. Carter, 11/25, for crew: "Collapsed, fixed".
+- **The rail's head and foot.** The workspace's mark sits at the top, centred on the rail and larger than the room icons, with its name and the team's faces beside it. The rooms sit together in one quiet group under it. The person's own plate sits at the foot. Carter, 12/3: "the top left workspace icon needs to be centered and larger", then yes to the Frame lite nav.
+- **No room name at the top on desktop.** The lit room in the rail already says where you are. A phone keeps the room name. Carter, 12/3: "do we need the breadcrumb titles up top on desktop?", then "yes" to dropping them.
+- **One way to make, one way back.** One "new" per room, and back is a round ‹ at the top left of any page inside a room.
 - **No room twice.** A room has one way in. A screen does not repeat the rail as a list of doors, and a tab does not repeat a rail item.
 - The current room is lit, not boxed: the room's light pools behind its icon. Hover is a faint ink tint.
 - A room with something new shows a count. Never a bare dot.
 - A collapsed rail names each room in a tip. The first tip waits; the rest follow the pointer at once.
 - Settings and the other pages open from the portrait menu. The rail is crossed by keyboard as well as by hand.
+- Search knows the room. It ranks what belongs to the room you are in first. Carter, 12/3: "when in settings its searching settings, when in contacnts for example it would present contacnts primarily".
 
 ## Rooms
 
@@ -103,6 +111,7 @@ Folio keeps a person on their frequency. It never hurries them.
 - Two brand roles. *Arrive*, an emerald, marks an arrival, once per screen. *Clear*, a clarified white, is what a thing takes as it resolves.
 - Depth comes from surface steps, hairlines and the room's light, not from decorative gradients.
 - Icons come from one set, at one size and stroke per place, in the colour of their text role. No emoji in chrome.
+- The exception is a gate to another service: an integration shows that brand's own mark. Carter, 12/3: "need more eyecandy even just icons of other trusted brands like twillio or meta in the integrations ux, that is important to have these gates nicely build".
 - AA contrast for all text, small labels included.
 
 ## Light
@@ -136,7 +145,9 @@ Carter: "with any visual update i want to consider using the manifested light , 
 ## Behaviour
 
 - Undo over confirm, for anything reversible.
-- Autosave with a quiet "Saved". Edit in place, not in a modal.
+- Autosave with a quiet "Saved", a status and never a button. Edit in place, not in a modal.
+- What runs by itself is shown, not operated. Its view says when it goes, who gets it, what they get and where answers land, and each part opens its editor. A view sits beside a function and never replaces it. Carter, 12/3: "it goes out automatically... we can make this a visualizer where they can open the form editors"; "the visualizer idea doesent really replace the share function".
+- A status says only what the system can know. A text reports Sent and Answered, never Opened.
 - A side panel, not a modal, for what stays open while the person works.
 - An action is visible where it is needed. Hover only reveals what is also reachable by keyboard.
 - A loader waits before it shows, and a skeleton matches the final layout so nothing jumps.
@@ -169,6 +180,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - Anything explaining the interface to the person using it.
 - A title that repeats the navigation. A room reachable two ways.
 - Red or amber used to hurry someone. A status dot with no label.
+- A bar across the top. A room name at the top of a desktop room. Two "new" buttons in one room.
 - Blobs and sparkles for AI. Light that crosses text or pulses.
 - A frame or panel drawn around a room. Boxes where a hairline would do.
 - Emoji as icons or decoration. Pills and badges on everything.
