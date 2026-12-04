@@ -25,7 +25,7 @@ metadata:
 1. **Look.** Render it and judge what a person sees, not the source.
 2. **Cut.** Remove what has not earned its place before adding anything.
 3. **Fix the largest fault first.** Hierarchy, then spacing, then motion, then polish.
-4. **Judge.** A new look is scored with the rubric in standard.md, one line of evidence per score, before and after. A small fix is checked against interface.md's Bare rules and its signs; the rubric costs more than a one-row fix is worth.
+4. **Judge.** A new look is scored with the rubric in standard.md, one line of evidence per score, before and after. A small fix is checked against interface.md's Bare rules; the rubric costs more than a one-row fix is worth.
 5. **Report** both judgments side by side, what changed and why, and what you left alone.
 
 ## Hold to
