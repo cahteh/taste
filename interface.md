@@ -9,7 +9,6 @@ These are rules, not values. Sizes, colours and fonts live in each project's tok
 - **Folio** opens on the fiat themes: a dialed-in, ordinary CRM, light or dark, never dark by default. Every rule here applies.
 - **One Light** turns that CRM into something more magical. Light is its material. Every rule here applies, and Light weighs more.
 - **A lite workspace**, a client's, is Macro lite: the basics done well, light as the medium, arranged to fit its people. Carter, 12/3: "we keep it macrolite... light is our medium we can arrange it however and craft RESPONSIVE, and simple UX to help out users self actualize and self trancend". And: "macro has the basics down very well and the basics are most important". Its direction grows from what is ruled, not from bake-offs.
-- **Start simple.** A workspace opens with the basics. Extras such as a weekly planner wait for a later update. Carter, 12/3: "lets keep it simple no need for this rn".
 - **The Clarity website** takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and nothing else. Its own rules live in its repo's `DESIGN.md`.
 
 ## Bare
@@ -18,7 +17,7 @@ These are rules, not values. Sizes, colours and fonts live in each project's tok
 - No title that repeats the navigation or the breadcrumb. A section does not restate its own name. A home screen's greeting is its title.
 - What may stay: a real constraint, a consequence the person must know before acting, and a status.
 - One place to change a setting. One save per view.
-- A workspace's settings hold only what its people use. Staff and developer settings live in the console. Carter, 12/3: "all dev / clarity admin stuff should be on my console interface shadowream to clean up our product".
+- A workspace's settings hold only what its people use.
 
 ## Calm
 
@@ -35,23 +34,19 @@ Folio never hurries a person.
 - A record opens beside the list, so the list stays in view.
 - Quiet chrome. Parts are split by hairline rules, not boxes. A card is for the one thing on a screen that floats or repeats. Shadow belongs to floating layers only.
 - Two control heights: one for main actions, one for compact ones.
-- **A dropdown earns its place.** A poor one is replaced, not restyled. Carter, 12/3: "this dropdown is horrible".
 - **Rooms line up.** Every room shares one left edge, one top line and one right edge. Two shapes only: split (a list with the record beside it) or full, edge to edge. Home is the one centred room. Carter, 12/3: "i think all the rooms need to be alligned and properly balenced / configured..", then yes to edge to edge.
 - **No bar across the top.** The top controls float on the page, and only the page's content scrolls under them. Carter, 12/3: "i dont want any sort of bar up top, nav comps up top should float on page... when it is neccary it can happen within the page container so the uppar nav stays in place".
 
 ## Navigation
 
 - **The rail.** Flat, grouped rooms split by a rule. No nested trees and no catch-all menu on it. The owner chooses the rooms, and a person may change them for themselves.
-- A workspace with few rooms keeps the rail collapsed and fixed: icons only, no toggle. Carter, 11/25, for crew: "Collapsed, fixed".
 - **The rail's head and foot.** The workspace's mark sits at the top, centred on the rail and larger than the room icons, with its name and the team's faces beside it. The rooms sit together in one quiet group under it. The person's own plate sits at the foot. Carter, 12/3: "the top left workspace icon needs to be centered and larger", then yes to the Frame lite nav.
 - **No room name at the top on desktop.** The lit room in the rail already says where you are. A phone keeps the room name. Carter, 12/3: "do we need the breadcrumb titles up top on desktop?", then "yes" to dropping them.
 - **One way to make, one way back.** One "new" per room, and back is a round ‹ at the top left of any page inside a room.
 - **No room twice.** A room has one way in. A screen does not repeat the rail as a list of doors, and a tab does not repeat a rail item.
-- **A teammate's face does not open a message.** Clicking a teammate does not drop the person into a DM in the inbox. Carter, 12/3: "clicking a teamate opens a dm with them in indox, this is no good".
 - The current room is lit, not boxed: the room's light pools behind its icon. Hover is a faint ink tint.
 - A room with something new shows a count. Never a bare dot.
 - A collapsed rail names each room in a tip. The first tip waits; the rest follow the pointer at once.
-- **The portrait menu holds the person's own things.** Settings opens from it, and integrations sit inside Settings. Keyboard shortcuts are not in it. Carter, 12/3: "keyboard shortcuts shouldnet be here , integrations should be sat in sewttings, settings should be in here".
 - The rail is crossed by keyboard as well as by hand.
 - Search knows the room. It ranks what belongs to the room you are in first. Carter, 12/3: "when in settings its searching settings, when in contacnts for example it would present contacnts primarily".
 
@@ -69,10 +64,7 @@ Folio never hurries a person.
 *Sheet*: Old English *scēte*, a cloth spread out. A grid people already know, kept.
 
 - A client who ran on a spreadsheet gets a sheet, not a form. EH Baker's crew sheet is the model for Folio's default sheet. Carter, 11/26: "the default folio sheet will be modeled after this one exactly".
-- Column letters stay. Carter, 11/26: "i like the letters and want it to be a true folio sheet".
-- Tabs keep the client's own names from the sheet they left: Assign Crew, Report Log. The room around them keeps Folio's name (Schedule).
 - One sheet, one component, one Sheet menu, wherever it opens: in its room or as a file in Drive. A file's name shows once, in the top bar.
-- A second view of the same data is a tab of the same sheet, not a new room. Carter, 11/26: "reports should be on another tab of the sheet just like their used to on google sheets".
 
 ## Play
 
@@ -81,8 +73,6 @@ Folio never hurries a person.
 - Folio is a CRM first. The game sits behind it, reached on purpose, and stays out of fiat's daily screens.
 - What is lit records what a person did, taken from History. Each lit thing names the record that lit it and opens it.
 - No points, streaks, numbered levels or leaderboards. No confetti or sparkle. No copy that explains the game.
-- **The Craft in One Light is a sky.** Each room is a constellation, each deed a star, the Calling a few faint stars at the rim. The screen holds about one constellation; the whole sky is crossed by free camera, with a small map and a way home. Carter, 11/26: "the full span of this skill tree requireds navigating free cam around the board"; "almost like constallations, were getting somwhere, destiny UX is cool".
-- **The Craft in fiat is simplified advancements.** One tab per room held, a small fixed tree read left to right that fits one screen: square frames, elbow lines, a card on hover. Carter, 11/26: "a simplified advancements, a la minecraft, for the fiat view of these". The mechanic is taken, never the look, art or icons.
 - What is next is named; what lies beyond it stays unnamed and faint.
 
 ## Marks
@@ -148,11 +138,8 @@ Carter: "with any visual update i want to consider using the manifested light , 
 
 - Undo over confirm, for anything reversible.
 - Autosave with a quiet "Saved", a status and never a button. Edit in place, not in a modal.
-- What runs by itself is shown, not operated. Its view says when it goes, who gets it, what they get and where answers land, and each part opens its editor. A view sits beside a function and never replaces it. Carter, 12/3: "it goes out automatically... we can make this a visualizer where they can open the form editors"; "the visualizer idea doesent really replace the share function".
 - A status says only what the system can know. A text reports Sent and Answered, never Opened.
-- **Presence is shown, never set.** It lights when others are active in the workspace and goes out when they leave. It is never left green. Carter, 12/3: "i dont even want this to be set manually it just shows when other users are active"; "the team presense needs to be accuratre not always green".
 - A side panel, not a modal, for what stays open while the person works.
-- **One log, kept current.** A person reads one up-to-date log, not a stack of days to sift. Filters and views come later. Carter, 12/3: "take the same concept thjey alr have with one massive up to date log, we can then give him filters / views in later updates."
 - **An overlay closes with an X.** Discard is never the only way out. Carter, 12/3: "it cant beclosed bt x only diuscard.. i hate this..".
 - An action is visible where it is needed. Hover only reveals what is also reachable by keyboard.
 - A loader waits before it shows, and a skeleton matches the final layout so nothing jumps.
