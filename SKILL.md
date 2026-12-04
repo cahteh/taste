@@ -35,4 +35,3 @@ metadata:
 - An approved design is built as drawn, look and motion. It is not the old screen nudged toward it.
 - Quote Carter exactly. A rule that came from him carries his words and the date.
 - Never rename the product, redraw its marks, or invent features, claims, copy or data.
-- The score measures the work. It does not design it.

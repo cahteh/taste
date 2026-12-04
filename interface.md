@@ -7,40 +7,37 @@ These are rules, not values. Sizes, colours and fonts live in each project's tok
 ## Where these rules apply
 
 - **Folio** opens on the fiat themes: a dialed-in, ordinary CRM, light or dark, never dark by default. Every rule here applies.
-- **The HUD theme** turns that CRM into something more magical. Light is its material. Every rule here applies, and Light weighs more.
+- **One Light** turns that CRM into something more magical. Light is its material. Every rule here applies, and Light weighs more.
 - **A lite workspace**, a client's, is Macro lite: the basics done well, light as the medium, arranged to fit its people. Carter, 12/3: "we keep it macrolite... light is our medium we can arrange it however and craft RESPONSIVE, and simple UX to help out users self actualize and self trancend". And: "macro has the basics down very well and the basics are most important". Its direction grows from what is ruled, not from bake-offs.
 - **Start simple.** A workspace opens with the basics. Extras such as a weekly planner wait for a later update. Carter, 12/3: "lets keep it simple no need for this rn".
-- **The Clarity website** is a normal, friendly site with real content, testimonials, videos and docs. It takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and nothing else.
+- **The Clarity website** takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and nothing else. Its own rules live in its repo's `DESIGN.md`.
 
 ## Bare
 
 - No callouts, subtitles, helper notes, taglines or flavour text. If a control needs a sentence, fix the control.
 - No title that repeats the navigation or the breadcrumb. A section does not restate its own name. A home screen's greeting is its title.
 - What may stay: a real constraint, a consequence the person must know before acting, and a status.
-- One place to change a setting. One save per view, and autosave where it can.
+- One place to change a setting. One save per view.
 - A workspace's settings hold only what its people use. Staff and developer settings live in the console. Carter, 12/3: "all dev / clarity admin stuff should be on my console interface shadowream to clean up our product".
 
 ## Calm
 
-Folio keeps a person on their frequency. It never hurries them.
+Folio never hurries a person.
 
 - No urgency colours. Red and amber do not mark what is late, failed or waiting. Plain words do ("Didn't send", "Check"), set in ink where the rest of the row is muted, with the action beside them.
 - Order carries urgency. What blocks the day comes first.
 - No alarms, no shaking, no counters that race. A count is a plain number.
 - A list of things that need the person ends. When it is empty it says so once, in muted text, and the moment flashes clear.
-- Destructive actions say what they do in their label. Undo comes before confirm.
+- Destructive actions say what they do in their label.
 
 ## Layout
 
-- A screen holds exactly what it needs. A record opens beside the list, so the list stays in view.
+- A record opens beside the list, so the list stays in view.
 - Quiet chrome. Parts are split by hairline rules, not boxes. A card is for the one thing on a screen that floats or repeats. Shadow belongs to floating layers only.
-- Spacing steps by 4. Space inside a group is smaller than space between groups. Equal things get equal sizes.
-- Things line up: icons in one column, labels on one line, numbers right-aligned.
 - Two control heights: one for main actions, one for compact ones.
 - **A dropdown earns its place.** A poor one is replaced, not restyled. Carter, 12/3: "this dropdown is horrible".
 - **Rooms line up.** Every room shares one left edge, one top line and one right edge. Two shapes only: split (a list with the record beside it) or full, edge to edge. Home is the one centred room. Carter, 12/3: "i think all the rooms need to be alligned and properly balenced / configured..", then yes to edge to edge.
 - **No bar across the top.** The top controls float on the page, and only the page's content scrolls under them. Carter, 12/3: "i dont want any sort of bar up top, nav comps up top should float on page... when it is neccary it can happen within the page container so the uppar nav stays in place".
-- Nested radius: inner equals outer minus padding.
 
 ## Navigation
 
@@ -64,7 +61,7 @@ Folio keeps a person on their frequency. It never hurries them.
 
 - An opened room hangs in the space at the centre, with no frame around it and no panel behind it (Carter, 11/22). Its parts stay split by rules.
 - A room opens full screen, split beside another, or as a companion beside the one in use.
-- Each room opens one way and closes one way. Escape goes back one step, on every page.
+- Escape goes back one step, on every page.
 - The house lights go down when a room opens, so its light can be read.
 
 ## Sheets
@@ -127,7 +124,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - It needs no lamp. A source may come later, by Carter's choice.
 - It is calm. It holds still and never pulses. Only something live may breathe, and then slowly.
 - It reads the theme's own roles, so each theme lights itself.
-- Every visual change asks whether the light belongs in it. Light that only decorates is left out.
+- Light that only decorates is left out.
 
 ## Envoys
 
@@ -159,7 +156,6 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - **An overlay closes with an X.** Discard is never the only way out. Carter, 12/3: "it cant beclosed bt x only diuscard.. i hate this..".
 - An action is visible where it is needed. Hover only reveals what is also reachable by keyboard.
 - A loader waits before it shows, and a skeleton matches the final layout so nothing jumps.
-- Every state is designed: loading, empty, error, too much data.
 - A visible focus ring for the keyboard.
 
 ## Charts
@@ -185,19 +181,12 @@ Carter: "with any visual update i want to consider using the manifested light , 
 
 ## Signs it is not finished
 
-- Anything explaining the interface to the person using it.
-- A title that repeats the navigation. A room reachable two ways.
-- Red or amber used to hurry someone. A status dot with no label.
-- A bar across the top. A room name at the top of a desktop room. Two "new" buttons in one room.
-- Blobs and sparkles for AI. Light that crosses text or pulses.
-- A frame or panel drawn around a room. Boxes where a hairline would do.
-- Emoji as icons or decoration. Pills and badges on everything.
-- A control that does nothing. It is removed, not kept for later. Carter, 12/3: "does nothing".
+Any rule above, broken, is a sign. These are the ones no rule holds.
+
+- A status dot with no label.
+- Pills and badges on everything.
 - Read-only values styled as fields.
-- A raw colour in a view.
-- A screen that would fit another product with the name swapped.
-- A mark used as decoration, or repeated until it means nothing.
-- Points, streaks or levels. A game that explains itself.
+- A control that does nothing. It is removed, not kept for later. Carter, 12/3: "does nothing".
 
 ---
 
