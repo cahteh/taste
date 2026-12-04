@@ -51,7 +51,8 @@ Folio keeps a person on their frequency. It never hurries them.
 - The current room is lit, not boxed: the room's light pools behind its icon. Hover is a faint ink tint.
 - A room with something new shows a count. Never a bare dot.
 - A collapsed rail names each room in a tip. The first tip waits; the rest follow the pointer at once.
-- Settings and the other pages open from the portrait menu. The rail is crossed by keyboard as well as by hand.
+- **The portrait menu holds the person's own things.** Settings opens from it, and integrations sit inside Settings. Keyboard shortcuts are not in it. Carter, 12/3: "keyboard shortcuts shouldnet be here , integrations should be sat in sewttings, settings should be in here".
+- The rail is crossed by keyboard as well as by hand.
 - Search knows the room. It ranks what belongs to the room you are in first. Carter, 12/3: "when in settings its searching settings, when in contacnts for example it would present contacnts primarily".
 
 ## Rooms
