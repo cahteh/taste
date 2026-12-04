@@ -9,6 +9,7 @@ These are rules, not values. Sizes, colours and fonts live in each project's tok
 - **Folio** opens on the fiat themes: a dialed-in, ordinary CRM, light or dark, never dark by default. Every rule here applies.
 - **The HUD theme** turns that CRM into something more magical. Light is its material. Every rule here applies, and Light weighs more.
 - **A lite workspace**, a client's, is Macro lite: the basics done well, light as the medium, arranged to fit its people. Carter, 12/3: "we keep it macrolite... light is our medium we can arrange it however and craft RESPONSIVE, and simple UX to help out users self actualize and self trancend". And: "macro has the basics down very well and the basics are most important". Its direction grows from what is ruled, not from bake-offs.
+- **Start simple.** A workspace opens with the basics. Extras such as a weekly planner wait for a later update. Carter, 12/3: "lets keep it simple no need for this rn".
 - **The Clarity website** is a normal, friendly site with real content, testimonials, videos and docs. It takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and nothing else.
 
 ## Bare
@@ -36,6 +37,7 @@ Folio keeps a person on their frequency. It never hurries them.
 - Spacing steps by 4. Space inside a group is smaller than space between groups. Equal things get equal sizes.
 - Things line up: icons in one column, labels on one line, numbers right-aligned.
 - Two control heights: one for main actions, one for compact ones.
+- **A dropdown earns its place.** A poor one is replaced, not restyled. Carter, 12/3: "this dropdown is horrible".
 - **Rooms line up.** Every room shares one left edge, one top line and one right edge. Two shapes only: split (a list with the record beside it) or full, edge to edge. Home is the one centred room. Carter, 12/3: "i think all the rooms need to be alligned and properly balenced / configured..", then yes to edge to edge.
 - **No bar across the top.** The top controls float on the page, and only the page's content scrolls under them. Carter, 12/3: "i dont want any sort of bar up top, nav comps up top should float on page... when it is neccary it can happen within the page container so the uppar nav stays in place".
 - Nested radius: inner equals outer minus padding.
@@ -48,10 +50,12 @@ Folio keeps a person on their frequency. It never hurries them.
 - **No room name at the top on desktop.** The lit room in the rail already says where you are. A phone keeps the room name. Carter, 12/3: "do we need the breadcrumb titles up top on desktop?", then "yes" to dropping them.
 - **One way to make, one way back.** One "new" per room, and back is a round ‹ at the top left of any page inside a room.
 - **No room twice.** A room has one way in. A screen does not repeat the rail as a list of doors, and a tab does not repeat a rail item.
+- **A teammate's face does not open a message.** Clicking a teammate does not drop the person into a DM in the inbox. Carter, 12/3: "clicking a teamate opens a dm with them in indox, this is no good".
 - The current room is lit, not boxed: the room's light pools behind its icon. Hover is a faint ink tint.
 - A room with something new shows a count. Never a bare dot.
 - A collapsed rail names each room in a tip. The first tip waits; the rest follow the pointer at once.
-- Settings and the other pages open from the portrait menu. The rail is crossed by keyboard as well as by hand.
+- **The portrait menu holds the person's own things.** Settings opens from it, and integrations sit inside Settings. Keyboard shortcuts are not in it. Carter, 12/3: "keyboard shortcuts shouldnet be here , integrations should be sat in sewttings, settings should be in here".
+- The rail is crossed by keyboard as well as by hand.
 - Search knows the room. It ranks what belongs to the room you are in first. Carter, 12/3: "when in settings its searching settings, when in contacnts for example it would present contacnts primarily".
 
 ## Rooms
@@ -135,6 +139,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 
 ## Motion
 
+- **Fast before fancy.** A room answers at once. Drive above all is snappy and polished. Carter, 12/3: "drive especially needs to be snappy fast UX polisjed".
 - Motion explains a change. It is short and smooth, on one easing curve.
 - Three signatures. The *flash*: something resolves. The *pour*: things arrive in order. The *turn*: the other side of the same thing.
 - A screen that opens at once does not animate in. A pour plays on the first arrival only.
@@ -148,7 +153,10 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - Autosave with a quiet "Saved", a status and never a button. Edit in place, not in a modal.
 - What runs by itself is shown, not operated. Its view says when it goes, who gets it, what they get and where answers land, and each part opens its editor. A view sits beside a function and never replaces it. Carter, 12/3: "it goes out automatically... we can make this a visualizer where they can open the form editors"; "the visualizer idea doesent really replace the share function".
 - A status says only what the system can know. A text reports Sent and Answered, never Opened.
+- **Presence is shown, never set.** It lights when others are active in the workspace and goes out when they leave. It is never left green. Carter, 12/3: "i dont even want this to be set manually it just shows when other users are active"; "the team presense needs to be accuratre not always green".
 - A side panel, not a modal, for what stays open while the person works.
+- **One log, kept current.** A person reads one up-to-date log, not a stack of days to sift. Filters and views come later. Carter, 12/3: "take the same concept thjey alr have with one massive up to date log, we can then give him filters / views in later updates."
+- **An overlay closes with an X.** Discard is never the only way out. Carter, 12/3: "it cant beclosed bt x only diuscard.. i hate this..".
 - An action is visible where it is needed. Hover only reveals what is also reachable by keyboard.
 - A loader waits before it shows, and a skeleton matches the final layout so nothing jumps.
 - Every state is designed: loading, empty, error, too much data.
@@ -184,6 +192,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - Blobs and sparkles for AI. Light that crosses text or pulses.
 - A frame or panel drawn around a room. Boxes where a hairline would do.
 - Emoji as icons or decoration. Pills and badges on everything.
+- A control that does nothing. It is removed, not kept for later. Carter, 12/3: "does nothing".
 - Read-only values styled as fields.
 - A raw colour in a view.
 - A screen that would fit another product with the name swapped.
