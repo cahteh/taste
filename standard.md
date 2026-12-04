@@ -56,4 +56,4 @@ Scores run low on purpose: all 2s give 25, all 3s give 56. Under 30 is a templat
 
 **Template cap.** Swap the product's name for another's. If the work still fits, cap T4, T5, R3 and V3 at 2.
 
-Score before and after a change. Never change good work to raise a number.
+Never change good work to raise a number.
