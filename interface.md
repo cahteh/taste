@@ -138,6 +138,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 
 ## Motion
 
+- **Fast before fancy.** A room answers at once. Drive above all is snappy and polished. Carter, 12/3: "drive especially needs to be snappy fast UX polisjed".
 - Motion explains a change. It is short and smooth, on one easing curve.
 - Three signatures. The *flash*: something resolves. The *pour*: things arrive in order. The *turn*: the other side of the same thing.
 - A screen that opens at once does not animate in. A pour plays on the first arrival only.
