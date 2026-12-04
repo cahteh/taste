@@ -9,6 +9,7 @@ These are rules, not values. Sizes, colours and fonts live in each project's tok
 - **Folio** opens on the fiat themes: a dialed-in, ordinary CRM, light or dark, never dark by default. Every rule here applies.
 - **The HUD theme** turns that CRM into something more magical. Light is its material. Every rule here applies, and Light weighs more.
 - **A lite workspace**, a client's, is Macro lite: the basics done well, light as the medium, arranged to fit its people. Carter, 12/3: "we keep it macrolite... light is our medium we can arrange it however and craft RESPONSIVE, and simple UX to help out users self actualize and self trancend". And: "macro has the basics down very well and the basics are most important". Its direction grows from what is ruled, not from bake-offs.
+- **Start simple.** A workspace opens with the basics. Extras such as a weekly planner wait for a later update. Carter, 12/3: "lets keep it simple no need for this rn".
 - **The Clarity website** is a normal, friendly site with real content, testimonials, videos and docs. It takes Type, Colour, Light, Motion, Behaviour, Phones and Pictures from this page, and nothing else.
 
 ## Bare
