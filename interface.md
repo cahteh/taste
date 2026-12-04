@@ -37,6 +37,7 @@ Folio keeps a person on their frequency. It never hurries them.
 - Spacing steps by 4. Space inside a group is smaller than space between groups. Equal things get equal sizes.
 - Things line up: icons in one column, labels on one line, numbers right-aligned.
 - Two control heights: one for main actions, one for compact ones.
+- **A dropdown earns its place.** A poor one is replaced, not restyled. Carter, 12/3: "this dropdown is horrible".
 - **Rooms line up.** Every room shares one left edge, one top line and one right edge. Two shapes only: split (a list with the record beside it) or full, edge to edge. Home is the one centred room. Carter, 12/3: "i think all the rooms need to be alligned and properly balenced / configured..", then yes to edge to edge.
 - **No bar across the top.** The top controls float on the page, and only the page's content scrolls under them. Carter, 12/3: "i dont want any sort of bar up top, nav comps up top should float on page... when it is neccary it can happen within the page container so the uppar nav stays in place".
 - Nested radius: inner equals outer minus padding.
