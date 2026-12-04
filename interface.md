@@ -73,13 +73,14 @@ Folio never hurries a person.
 ## Type
 
 - One family for everything. No serif partner, no monospace. A serif inside a wordmark is part of the mark.
-- **Gradient text, done well.** Carter, 11/26: "can use gradient text , just not poorly". Done well, it reads as light falling on the type: one hue, on the one statement a screen leads with, legible at its faintest end.
+- **Gradient text, done well.** Carter, 11/26: "can use gradient text , just not poorly". Done well, it reads as light falling on the type: one hue, on the one statement a screen leads with, legible at its faintest end. Done poorly: several hues, an accent sweep, rainbow fills, or gradients on body text and labels.
 
 ## Colour
 
 - One accent, used rarely: the primary action, the selection, focus, the number that matters. Clarity blue, unless the owner picks another.
 - Two brand roles. *Arrive*, an emerald, marks an arrival, once per screen. *Clear*, a clarified white, is what a thing takes as it resolves.
 - No emoji in chrome. A gate to another service shows that brand's own mark. Carter, 12/3: "need more eyecandy even just icons of other trusted brands like twillio or meta in the integrations ux, that is important to have these gates nicely build".
+- AA contrast for all text, small labels included.
 
 ## Light
 
