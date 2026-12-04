@@ -171,7 +171,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - A phone gets its own design, not the desktop made small. It may differ in tabs and order.
 - One job per screen, one main action, fewer words. Never dense.
 - The tab bar follows the rail's rooms and order, unless the owner sets it otherwise.
-- A whole row is the target.
+- Targets are at least 40 tall. Text links get a 44 tap zone. A whole row is the target.
 
 ## Pictures
 
