@@ -148,6 +148,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - Autosave with a quiet "Saved", a status and never a button. Edit in place, not in a modal.
 - What runs by itself is shown, not operated. Its view says when it goes, who gets it, what they get and where answers land, and each part opens its editor. A view sits beside a function and never replaces it. Carter, 12/3: "it goes out automatically... we can make this a visualizer where they can open the form editors"; "the visualizer idea doesent really replace the share function".
 - A status says only what the system can know. A text reports Sent and Answered, never Opened.
+- **Presence is shown, never set.** It lights when others are active in the workspace and goes out when they leave. It is never left green. Carter, 12/3: "i dont even want this to be set manually it just shows when other users are active"; "the team presense needs to be accuratre not always green".
 - A side panel, not a modal, for what stays open while the person works.
 - **An overlay closes with an X.** Discard is never the only way out. Carter, 12/3: "it cant beclosed bt x only diuscard.. i hate this..".
 - An action is visible where it is needed. Hover only reveals what is also reachable by keyboard.
