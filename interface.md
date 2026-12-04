@@ -34,13 +34,10 @@ Folio never hurries a person.
 
 - A record opens beside the list, so the list stays in view.
 - Quiet chrome. Parts are split by hairline rules, not boxes. A card is for the one thing on a screen that floats or repeats. Shadow belongs to floating layers only.
-- Space inside a group is smaller than space between groups. Equal things get equal sizes.
-- Things line up: icons in one column, labels on one line, numbers right-aligned.
 - Two control heights: one for main actions, one for compact ones.
 - **A dropdown earns its place.** A poor one is replaced, not restyled. Carter, 12/3: "this dropdown is horrible".
 - **Rooms line up.** Every room shares one left edge, one top line and one right edge. Two shapes only: split (a list with the record beside it) or full, edge to edge. Home is the one centred room. Carter, 12/3: "i think all the rooms need to be alligned and properly balenced / configured..", then yes to edge to edge.
 - **No bar across the top.** The top controls float on the page, and only the page's content scrolls under them. Carter, 12/3: "i dont want any sort of bar up top, nav comps up top should float on page... when it is neccary it can happen within the page container so the uppar nav stays in place".
-- Nested radius: inner equals outer minus padding.
 
 ## Navigation
 
@@ -159,7 +156,6 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - **An overlay closes with an X.** Discard is never the only way out. Carter, 12/3: "it cant beclosed bt x only diuscard.. i hate this..".
 - An action is visible where it is needed. Hover only reveals what is also reachable by keyboard.
 - A loader waits before it shows, and a skeleton matches the final layout so nothing jumps.
-- Every state is designed: loading, empty, error, too much data.
 - A visible focus ring for the keyboard.
 
 ## Charts
