@@ -39,7 +39,6 @@ Folio never hurries a person.
 ## Navigation
 
 - **The rail.** Flat, grouped rooms split by a rule. No nested trees and no catch-all menu on it.
-- **The rail's head and foot.** The workspace's mark sits at the top, centred on the rail and larger than the room icons, with its name and the team's faces beside it. The rooms sit together in one quiet group under it. The person's own plate sits at the foot. Carter, 12/3: "the top left workspace icon needs to be centered and larger", then yes to the Frame lite nav.
 - **No room name at the top on desktop.** The lit room in the rail already says where you are. A phone keeps the room name. Carter, 12/3: "do we need the breadcrumb titles up top on desktop?", then "yes" to dropping them.
 - **One way to make, one way back.** One "new" per room. Back is a round ‹ at the top left of any page inside a room, and Escape goes back one step.
 - **No room twice.** A room has one way in. A screen does not repeat the rail as a list of doors, and a tab does not repeat a rail item.
