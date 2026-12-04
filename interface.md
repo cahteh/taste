@@ -80,7 +80,6 @@ Folio never hurries a person.
 - One accent, used rarely: the primary action, the selection, focus, the number that matters. Clarity blue, unless the owner picks another.
 - Two brand roles. *Arrive*, an emerald, marks an arrival, once per screen. *Clear*, a clarified white, is what a thing takes as it resolves.
 - No emoji in chrome. A gate to another service shows that brand's own mark. Carter, 12/3: "need more eyecandy even just icons of other trusted brands like twillio or meta in the integrations ux, that is important to have these gates nicely build".
-- AA contrast for all text, small labels included.
 
 ## Light
 
@@ -105,14 +104,12 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - **Fast before fancy.** A room answers at once. Carter, 12/3: "drive especially needs to be snappy fast UX polisjed".
 - Three signatures. The *flash*: something resolves. The *pour*: things arrive in order. The *turn*: the other side of the same thing.
 - A screen that opens at once does not animate in. Numbers roll only when the value changes. Nothing loops unless it is live.
-- Everything that moves has a reduced-motion version that shows the end state.
 
 ## Behaviour
 
 - Undo over confirm, for anything reversible. Autosave with a quiet "Saved", never a button. Edit in place, not in a modal.
 - A status says only what the system can know. A text reports Sent and Answered, never Opened.
 - **An overlay closes with an X.** Discard is never the only way out. Carter, 12/3: "it cant beclosed bt x only diuscard.. i hate this..".
-- A visible focus ring for the keyboard.
 
 ## Phones
 
