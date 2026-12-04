@@ -49,6 +49,7 @@ Folio keeps a person on their frequency. It never hurries them.
 - **No room name at the top on desktop.** The lit room in the rail already says where you are. A phone keeps the room name. Carter, 12/3: "do we need the breadcrumb titles up top on desktop?", then "yes" to dropping them.
 - **One way to make, one way back.** One "new" per room, and back is a round ‹ at the top left of any page inside a room.
 - **No room twice.** A room has one way in. A screen does not repeat the rail as a list of doors, and a tab does not repeat a rail item.
+- **A teammate's face does not open a message.** Clicking a teammate does not drop the person into a DM in the inbox. Carter, 12/3: "clicking a teamate opens a dm with them in indox, this is no good".
 - The current room is lit, not boxed: the room's light pools behind its icon. Hover is a faint ink tint.
 - A room with something new shows a count. Never a bare dot.
 - A collapsed rail names each room in a tip. The first tip waits; the rest follow the pointer at once.
