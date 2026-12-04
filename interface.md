@@ -151,6 +151,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - A status says only what the system can know. A text reports Sent and Answered, never Opened.
 - **Presence is shown, never set.** It lights when others are active in the workspace and goes out when they leave. It is never left green. Carter, 12/3: "i dont even want this to be set manually it just shows when other users are active"; "the team presense needs to be accuratre not always green".
 - A side panel, not a modal, for what stays open while the person works.
+- **One log, kept current.** A person reads one up-to-date log, not a stack of days to sift. Filters and views come later. Carter, 12/3: "take the same concept thjey alr have with one massive up to date log, we can then give him filters / views in later updates."
 - **An overlay closes with an X.** Discard is never the only way out. Carter, 12/3: "it cant beclosed bt x only diuscard.. i hate this..".
 - An action is visible where it is needed. Hover only reveals what is also reachable by keyboard.
 - A loader waits before it shows, and a skeleton matches the final layout so nothing jumps.
