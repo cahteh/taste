@@ -189,6 +189,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - Blobs and sparkles for AI. Light that crosses text or pulses.
 - A frame or panel drawn around a room. Boxes where a hairline would do.
 - Emoji as icons or decoration. Pills and badges on everything.
+- A control that does nothing. It is removed, not kept for later. Carter, 12/3: "does nothing".
 - Read-only values styled as fields.
 - A raw colour in a view.
 - A screen that would fit another product with the name swapped.
