@@ -11,17 +11,9 @@
 - One concept, one name, defined once. Code, documents and screens use that word and no other.
 - A name is basic and modern.
 
-## Aristotle's three
+## Aristotle's check
 
-Aristotle's rhetoric comes before contemporary rhetoric. In the *Rhetoric* he names three modes of persuasion.
-
-| Mode | Greek | Root sense | The mode |
-| --- | --- | --- | --- |
-| Ethos | *ēthos* | Custom, habit, character | The speaker can be trusted |
-| Pathos | *pathos* | Feeling, emotion, suffering | The audience is moved, truly |
-| Logos | *logos*, from *legein*, to say, to gather | Word, account, reason | The proof is in the argument itself |
-
-Use them as a check. Everything said or shipped should hold all three: character you can trust, a feeling that is true, proof in the work.
+Ethos, pathos, logos. Everything said or shipped holds all three: character you can trust, a feeling that is true, proof in the work.
 
 ## Voice
 
