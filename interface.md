@@ -149,6 +149,7 @@ Carter: "with any visual update i want to consider using the manifested light , 
 - What runs by itself is shown, not operated. Its view says when it goes, who gets it, what they get and where answers land, and each part opens its editor. A view sits beside a function and never replaces it. Carter, 12/3: "it goes out automatically... we can make this a visualizer where they can open the form editors"; "the visualizer idea doesent really replace the share function".
 - A status says only what the system can know. A text reports Sent and Answered, never Opened.
 - A side panel, not a modal, for what stays open while the person works.
+- **An overlay closes with an X.** Discard is never the only way out. Carter, 12/3: "it cant beclosed bt x only diuscard.. i hate this..".
 - An action is visible where it is needed. Hover only reveals what is also reachable by keyboard.
 - A loader waits before it shows, and a skeleton matches the final layout so nothing jumps.
 - Every state is designed: loading, empty, error, too much data.
