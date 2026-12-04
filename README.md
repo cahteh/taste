@@ -10,4 +10,4 @@ git clone https://github.com/cahteh/taste ~/.claude/skills/taste
 
 ## Licence
 
-CC BY 4.0, see [LICENSE](LICENSE). The first version adapted [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, and some of its signs remain in [interface.md](interface.md). Credit both in copies and adaptations.
+CC BY 4.0, see [LICENSE](LICENSE). The first version adapted [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, and some of its lines remain in [interface.md](interface.md). Credit both in copies and adaptations.
