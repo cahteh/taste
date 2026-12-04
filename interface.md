@@ -34,7 +34,7 @@ Folio never hurries a person.
 
 - **Rooms line up.** Every room shares one left edge, one top line and one right edge. Two shapes only: split (a list with the record beside it) or full, edge to edge. Home is the one centred room. Carter, 12/3: "i think all the rooms need to be alligned and properly balenced / configured..", then yes to edge to edge.
 - **No bar across the top.** The top controls float on the page, and only the page's content scrolls under them. Carter, 12/3: "i dont want any sort of bar up top, nav comps up top should float on page... when it is neccary it can happen within the page container so the uppar nav stays in place".
-- An opened room hangs in the space at the centre, with no frame around it and no panel behind it (Carter, 11/22). Its parts are split by hairline rules, not boxes. A card is for the one thing on a screen that floats or repeats, and shadow belongs to floating layers only.
+- **No frame around a room,** and no panel behind it (Carter, 11/22). Its parts are split by hairline rules, not boxes. A card is for the one thing on a screen that floats or repeats, and shadow belongs to floating layers only.
 
 ## Navigation
 
@@ -51,7 +51,7 @@ Folio never hurries a person.
 *Sheet*: Old English *scēte*, a cloth spread out. A grid people already know, kept.
 
 - A client who ran on a spreadsheet gets a sheet, not a form. EH Baker's crew sheet is the model for Folio's default sheet. Carter, 11/26: "the default folio sheet will be modeled after this one exactly".
-- One sheet, one component, wherever it opens. A file's name shows once, in the top bar.
+- One sheet, one component, wherever it opens.
 
 ## Play
 
